@@ -54,4 +54,11 @@ dependencies {
     androidTestImplementation libs.androidx.compose.ui.test.junit4
     debugImplementation libs.androidx.compose.ui.tooling
     debugImplementation libs.androidx.compose.ui.test.manifest
+
+
+    // RxPermissions 依赖
+//    implementation(libs.rxpermissions)
+    implementation(libs.rxjava)
+    implementation(libs.rxandroid)
+
 }
